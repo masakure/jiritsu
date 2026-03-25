@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/weekly?secret=CRON_SECRET_をここに入れる",
+      "schedule": "0 22 * * 0"
+    }
+  ]
+}

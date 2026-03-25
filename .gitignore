@@ -1,0 +1,23 @@
+# 依存パッケージ
+node_modules/
+.pnp
+.pnp.js
+
+# ビルド成果物
+.next/
+out/
+build/
+
+# 環境変数（絶対にGitHubにあげない）
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# デバッグログ
+npm-debug.log*
+
+# OS固有
+.DS_Store
+Thumbs.db
